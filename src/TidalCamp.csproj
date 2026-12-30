@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><ApplicationIcon>assets/app.ico</ApplicationIcon>
+    <AssemblyName>TidalCamp</AssemblyName><Deterministic>true</Deterministic><DebugType>none</DebugType><Version>1.3.0</Version><Authors>GC</Authors><Product>潮汐营地</Product>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="assets/logo-1024.png" /><Page Remove="assets/logo-mark.xaml" /></ItemGroup>
+</Project>

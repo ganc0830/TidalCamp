@@ -1,0 +1,14 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.lnk
+*.key
+*.pfx
+*.p12
+*.dat
+*.log
+*.tmp
+*.zip
